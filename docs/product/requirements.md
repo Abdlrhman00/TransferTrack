@@ -46,12 +46,12 @@
 ### Search, dashboard, and reporting
 
 - **FR-050 (P0):** The administrator shall search and filter transfers by date range, recipient, method, category, currency, and amount range. Date filters use Africa/Cairo local calendar boundaries.
-- **FR-051 (P1):** The administrator should be able to search title, notes, and reference number.
+- **FR-051 (P0):** The administrator shall be able to search relevant textual transfer fields, including title/description, notes, and reference number, in addition to structured filters.
 - **FR-052 (P0):** Transfer results shall show the number of matching records and total amounts grouped by currency.
-- **FR-053 (P0):** The administrator dashboard shall show period total(s) grouped by currency, transfer count, recent transfers, and method/category breakdowns for the selected period. The default period is the current Africa/Cairo calendar month. No exchange-rate conversion or mixed-currency grand total is permitted.
-- **FR-054 (P1):** The dashboard should show activity over time and distinct recipients represented for the selected period.
+- **FR-053 (P0):** The administrator dashboard shall show period total(s) grouped by currency, transfer count, recent transfers, and method/category breakdowns for the selected period. The default period is the current Africa/Cairo calendar month. Dashboard summaries exclude archived records. No exchange-rate conversion or mixed-currency grand total is permitted.
+- **FR-054 (P0):** The dashboard shall show transfer activity over time, including counts and amounts grouped by currency, and the distinct recipient count for the selected period. These summaries shall use the same period, exclude archived records, and never combine currencies.
 - **FR-055 (P0):** The administrator shall export the filtered transfer results as CSV, respecting active/archive filters and the same filters as the on-screen results.
-- **FR-056 (P0):** A recipient shall be able to view, search, and filter only their own transfers. Recipient summaries, if shown, shall use only that recipient’s records and group amounts by currency.
+- **FR-056 (P0):** A recipient shall be able to view, search, and filter only their own transfers. Recipient filters shall include date range, category, method, and currency, and may include relevant text search. All results and any summaries shall be restricted to that recipient’s records and group amounts by currency.
 
 ### Activity history and settings
 
@@ -115,10 +115,11 @@
 
 ### Search, dashboard, and reports
 
-- **US-30 (P0):** As an administrator, I want to filter historical transfers. **Acceptance:** selected filters combine predictably; empty results are clear; totals match the filtered records and remain separated by currency.
-- **US-31 (P0):** As an administrator, I want an overview for a period. **Acceptance:** dashboard period is visible; count and amounts reflect the selected period and active-record policy; amounts are grouped by currency.
+- **US-30 (P0):** As an administrator, I want to search and filter historical transfers. **Acceptance:** text search covers title/description, notes, and reference number; selected text and structured filters combine predictably; empty results are clear; totals match the filtered records and remain separated by currency.
+- **US-31 (P0):** As an administrator, I want an overview for a period. **Acceptance:** dashboard period is visible; totals, count, method/category breakdowns, and recent transfers reflect the selected period and exclude archived records; amounts are grouped by currency.
+- **US-34 (P0):** As an administrator, I want to review transfer activity over time and recipient counts. **Acceptance:** the selected period’s timeline shows transfer counts and amounts grouped by currency, and the dashboard shows the distinct recipients represented; archived transfers are excluded and no mixed-currency total is calculated.
 - **US-32 (P0):** As an administrator, I want to export a filtered report. **Acceptance:** CSV rows match the selected filters and archive policy; exported totals/records do not include data outside the administrator’s chosen results.
-- **US-33 (P0):** As a recipient, I want to find my prior transfers. **Acceptance:** recipient search and filters operate only within that recipient’s record set.
+- **US-33 (P0):** As a recipient, I want to find and filter my prior transfers. **Acceptance:** date-range, category, method, and currency filters (and available text search) operate only within that recipient’s record set; direct access to another recipient’s record remains denied.
 
 ### Activity and settings
 

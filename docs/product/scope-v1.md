@@ -19,9 +19,9 @@ Deliver a secure, admin-first web application that records historical transfers,
 - EGP as default currency and EGP/USD initially; admin selects currency per transfer; configurable/extensible currency list; reports group by currency with no conversion or mixed-currency grand total.
 - Starter methods (Cash, Vodafone Cash, InstaPay, Bank transfer, Other) and categories (Support, Gift, Reimbursement, Personal, Other). Admin can add, rename, deactivate, and reactivate both in V1; historical associations and display are preserved.
 - Private PDF/JPG/JPEG/PNG attachments, maximum 10 MB each and 5 per transfer. Recipient visibility is configurable per attachment and off by default. Only admin can remove; removal immediately revokes application access and is audited. No public URLs.
-- Admin search/filter by period, recipient, method, category, currency, and amount range.
-- Recipient list/detail/search constrained to that recipient’s own records.
-- Admin dashboard with period totals by currency, count, recent transfers, and method/category breakdowns.
+- Admin search/filter by period, recipient, method, category, currency, and amount range, plus text search across title/description, notes, and reference number.
+- Recipient list/detail/search constrained to that recipient’s own records, with P0 filters for date range, category, method, and currency (and relevant text search).
+- Admin dashboard with period totals by currency, count, recent transfers, and method/category breakdowns, plus transfer activity over time (counts and amounts grouped by currency) and a distinct recipient count. Dashboard summaries exclude archived records.
 - CSV export of filtered admin results, with totals grouped by currency.
 - Admin activity log for important transfer, recipient status, attachment, method/category/currency changes, including archive and restore.
 - Archive requires confirmation; reason is optional. Admin can view and restore archived records; restore is audited. Archived records are excluded from default lists, reports, and dashboard totals. Permanent transfer deletion is unavailable.
@@ -30,10 +30,8 @@ Deliver a secure, admin-first web application that records historical transfers,
 
 ### P1 — Include if implementation capacity permits without weakening P0
 
-- Text search across descriptions, notes, and reference numbers.
-- Dashboard activity over time and distinct recipient count.
 - Activity filters.
-- Recipient summary totals and useful recipient-side filters.
+- Recipient summary totals.
 - Conflict detection for simultaneous edits (especially relevant if more than one admin is later supported).
 
 ## Features excluded from V1

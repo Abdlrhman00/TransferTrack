@@ -65,11 +65,11 @@ V1 provides starter methods Cash, Vodafone Cash, InstaPay, Bank transfer, and Ot
 
 ### Dashboard
 
-The administrator dashboard summarizes the selected period (default: current calendar month in Africa/Cairo): total amount grouped by currency, transfer count, recent transfers, and breakdowns by method and category. EGP is the default currency; EGP and USD are initially supported, and the currency list is configurable and extensible. The admin selects a currency for each transfer. No exchange-rate conversion or mixed-currency grand total is provided. V1 does not provide forecasting or complex comparisons.
+The administrator dashboard summarizes the selected period (default: current calendar month in Africa/Cairo): total amount grouped by currency, transfer count, recent transfers, and breakdowns by method and category. It also shows transfer activity over time (counts and amounts grouped by currency) and the distinct recipient count for the period. All dashboard summaries exclude archived transfers. EGP is the default currency; EGP and USD are initially supported, and the currency list is configurable and extensible. The admin selects a currency for each transfer. No exchange-rate conversion or mixed-currency grand total is provided. V1 does not provide forecasting or complex comparisons.
 
 ### Search, filters, and reports
 
-The administrator can search and filter transfers by date range, recipient, method, category, currency, amount range, and text matching relevant descriptive/reference fields. Results show totals grouped by currency and can be exported as CSV. Archived records are excluded by default, with a way for the admin to view/include them. Recipients can search/filter only their own records using appropriate date, category/method, and text criteria. Date filtering and reporting use Africa/Cairo local calendar boundaries.
+The administrator can search and filter transfers by date range, recipient, method, category, currency, amount range, and text in relevant transfer fields (title/description, notes, and reference number). Results show totals grouped by currency and can be exported as CSV. Archived records are excluded by default, with a way for the admin to view/include them. Recipients can search and filter only their own records by date range, category, method, currency, and relevant text. Date filtering and reporting use Africa/Cairo local calendar boundaries.
 
 ### Attachments
 

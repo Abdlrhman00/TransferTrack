@@ -92,15 +92,15 @@ flowchart TD
 ## Searching and filtering
 
 1. User opens the transfer list and enters text or selects filters.
-2. Administrator filters may include period, recipient, method, category, currency, amount, and archive inclusion. Date boundaries use Africa/Cairo local calendar time. Recipient filters apply only to their own records.
+2. Administrator can search title/description, notes, and reference number and filter by period, recipient, method, category, currency, amount, and archive inclusion. Recipients can filter by date range, category, method, and currency, and search relevant text, within their own records only. Date boundaries use Africa/Cairo local calendar time.
 3. Results, count, and totals update for matching records; totals are separated by currency.
 4. User can clear or adjust filters. Empty results retain the chosen criteria and explain that there were no matches.
 
 ## Reviewing dashboard
 
 1. Administrator opens the dashboard; the default period is the current calendar month in Africa/Cairo.
-2. Dashboard shows totals by currency, transfer count, recent transfers, and method/category breakdowns.
-3. Administrator selects another supported period; summaries update using active records by default.
+2. Dashboard shows totals by currency, transfer count, recent transfers, and method/category breakdowns, plus a timeline of transfer counts and amounts by currency and the distinct recipient count.
+3. Administrator selects another supported period; all summaries update for that period and exclude archived records.
 4. No exchange-rate conversion or mixed-currency grand total is calculated. Transfer dates are date-only; creation/modification timestamps are stored UTC and displayed in Cairo local time.
 
 ## Generating reports
