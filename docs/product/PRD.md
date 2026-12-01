@@ -1,6 +1,6 @@
 # TransferTrack — Product Requirements Document
 
-**Status:** Draft for product approval  
+**Status:** Approved for V1 (Phase 1 complete)
 **Version:** V1 scope  
 **Audience:** Product, design, and implementation
 

@@ -1,6 +1,6 @@
 # TransferTrack — V1 Scope
 
-**Status:** Draft for product approval
+**Status:** Approved for V1 (Phase 1 complete)
 
 ## V1 outcome
 

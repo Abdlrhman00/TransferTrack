@@ -1,6 +1,6 @@
 # TransferTrack — User Flows
 
-**Status:** Draft for product approval. Diagrams describe the approved V1 behavior.
+**Status:** Approved for V1 (Phase 1 complete). Diagrams describe the approved V1 behavior.
 
 ## Admin login
 

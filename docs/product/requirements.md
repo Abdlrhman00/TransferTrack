@@ -1,6 +1,6 @@
 # TransferTrack — Requirements
 
-**Status:** Draft for product approval. Priority definitions: **P0** required for a safe, useful V1; **P1** valuable V1 capability after P0; **P2** optional or future capability.
+**Status:** Approved for V1 (Phase 1 complete). Priority definitions: **P0** required for a safe, useful V1; **P1** valuable V1 capability after P0; **P2** optional or future capability.
 
 ## Functional requirements
 
